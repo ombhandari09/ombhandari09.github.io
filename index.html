@@ -1,8 +1,16 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Om's World</title><meta property="og:title" content="Om's World"><meta name="description" content="Explore Om Bhandari’s interactive 3D mountain home, meet the pets and take a seat at the trading desk.">
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Om Bhandari | Om's World – Interactive 3D Mountain House</title>
+<link rel="canonical" href="https://ombhandari09.github.io/">
+<meta name="author" content="Om Bhandari">
+<meta name="description" content="Explore Om Bhandari’s interactive 3D mountain house. Visit the trading desk, start the bikes, play guitar and meet the pets in Om’s World.">
+<meta property="og:title" content="Om Bhandari | Om's World – Interactive 3D Mountain House">
+<meta property="og:description" content="Explore Om Bhandari’s interactive 3D mountain house. Visit the trading desk, start the bikes, play guitar and meet the pets in Om’s World.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ombhandari09.github.io/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Om's World", "url": "https://ombhandari09.github.io/", "description": "Explore Om Bhandari\u2019s interactive 3D mountain house. Visit the trading desk, start the bikes, play guitar and meet the pets in Om\u2019s World.", "creator": {"@type": "Person", "name": "Om Bhandari", "url": "https://ombhandari09.github.io/"}}</script>
 <style>
 *{box-sizing:border-box}body{margin:0;background:linear-gradient(#96cada,#ffe6b1 66%,#f9bd96);color:#163738;font:16px system-ui;height:100dvh;overflow:hidden}header,footer{position:absolute;width:100%;text-align:center;pointer-events:none}header{top:4vh}h1{font:bold clamp(39px,6vw,86px)/1 Georgia;margin:8px;letter-spacing:-.06em}small{letter-spacing:4px;font:bold 12px monospace;letter-spacing:3px}footer{bottom:4vh}button{pointer-events:auto;background:#163738;color:white;border:none;border-radius:32px;font:bold 15px system-ui;padding:13px 19px;margin:3px;cursor:pointer}button:hover,button:first-child{background:#ffdb83;color:#173437}canvas{touch-action:none;cursor:grab;display:block}dialog{color:inherit;background:#fff5dc;border:0;border-radius:22px;width:min(90vw,420px);padding:26px}dialog::backdrop{background:#12243388}body.dark{background:linear-gradient(#112041,#57416a,#ce8774);color:#fff5dc}dialog{color:#163738}p{line-height:1.5}#tip{font-size:14px;font-weight:600;text-shadow:0 0 8px #ffefbd}.dark #tip{text-shadow:none}@media(max-width:500px){button{padding:11px 13px;font-size:13px}}
 </style>
-<header><small>▲ MOUNTAIN HOUSE</small><h1>Om's World</h1><div id="weather" aria-label="Weather"></div></header>
+<header><small>▲ Om Bhandari</small><h1>Om's World</h1><div id="weather" aria-label="Weather"></div></header>
 <style>
 header,footer{z-index:2}header{top:3vh}footer{bottom:2vh}button:first-child{background:#163738;color:white}button[aria-pressed=true],button:hover{background:#ffdb83;color:#173437}#actions button{background:#fff5dc;color:#163738;padding:8px 14px}#tip{margin:6px}audio,select,input{width:100%;margin:10px 0}select{padding:10px}nav{display:flex;justify-content:center;flex-wrap:wrap}#actions{min-height:38px}button{padding:10px 15px}
 @media(max-width:600px){button,#actions button{font-size:12px;padding:9px 10px;margin:2px}#tip{font-size:12px}footer{bottom:3vh}}
@@ -34,7 +42,7 @@ body.dark:before{content:"";position:fixed;inset:0;pointer-events:none;backgroun
 @media(max-height:540px){#weather{margin:0}#weather button{padding:6px}}
 </style><footer><div id="actions"></div><p id="tip" role="status"></p><nav id="rooms"></nav></footer>
 <dialog id="music"><h2>Om’s speaker</h2><label>Add songs from your device<input id="files" type="file" accept="audio/*" multiple></label><select id="songs" aria-label="Playlist"><option value="valley.mp3">Mountain Dawn · Bansuri</option><option value="rain.mp3">Rain at Home · Lo-fi</option><option value="ride.mp3">Night Ride · Electronic</option></select><button id="removeSong">Remove song</button><audio controls id="player" preload="metadata" ></audio><p id="msg">Three original instrumentals included. Added songs stay in this browser.</p><form method="dialog"><button>Close</button></form></dialog>
-<dialog id="info"><h2 id="title"></h2><p id="copy"></p><form method="dialog"><button>Close</button></form></dialog>
+<dialog id="info"><h2 id="title">Om Bhandari</h2><p id="copy">Welcome to my interactive 3D mountain house. I’m Om Bhandari. Explore my trading desk, start the bikes or play a few notes on the guitar.</p><form method="dialog"><button>Close</button></form></dialog>
 <script>
 function showInfo(t='Om Bhandari',v='Welcome to my mountain house! My interests include trading, building indicators and exploring interactive websites.'){document.querySelector('#title').textContent=t;document.querySelector('#copy').textContent=v;document.querySelector('#info').showModal()}
 window.onerror=()=>document.getElementById('tip').textContent='3D unavailable. Open in Chrome or Safari with WebGL enabled.'
